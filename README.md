@@ -166,10 +166,10 @@ Hosted with **GitHub Pages**: repository *Settings → Pages → Deploy from a b
 
 | Name | Role | Algorithm explained in viva |
 |---|---|---|
-| _Member 1_ | _e.g. UI and design_ | _Brute force_ |
-| _Member 2_ | _e.g. Form and validation_ | _Greedy_ |
-| _Member 3_ | _e.g. Algorithms_ | _Dynamic programming_ |
-| _Member 4_ | _e.g. Testing and docs_ | _Backtracking_ |
+| Y.Manoj kumar |UI and design| _Brute force_ |
+| k.Chandu| Form and validation | _Greedy_ |
+| M.Meenish |  Algorithms | _Dynamic programming_ |
+| Sri Charan|  Testing and docs | _Backtracking_ |
 
 ---
 
