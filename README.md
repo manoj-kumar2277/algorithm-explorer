@@ -168,7 +168,7 @@ Hosted with **GitHub Pages**: repository *Settings → Pages → Deploy from a b
 |---|---|---|
 | Y.Manoj kumar |UI and design| _Brute force_ |
 | k.Chandu| Form and validation | _Greedy_ |
-| M.Minnesh |  Algorithms | _Dynamic programming_ |
+| M.Mineesh |  Algorithms | _Dynamic programming_ |
 | Sri Charan|  Testing and docs | _Backtracking_ |
 
 ---
